@@ -1,0 +1,301 @@
+/* =========================================================
+   Setup wizard (first run only)
+   Compact fluid layout for mobile and desktop
+   ========================================================= */
+
+body.setup-page .auth-card {
+    max-width: 640px;
+}
+
+.setup-wizard {
+    display: grid;
+    gap: 14px;
+}
+
+.setup-head {
+    text-align: center;
+}
+
+.setup-head .auth-subtitle {
+    margin-bottom: 0;
+}
+
+/* ---------------- Progress bar ---------------- */
+
+.setup-progress {
+    height: 6px;
+    border-radius: 99px;
+    background: #e2e8f0;
+    overflow: hidden;
+}
+
+.setup-progress-bar {
+    width: 25%;
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(90deg, #6366f1, #8b5cf6, #22d3ee);
+    transition: width 0.3s ease;
+}
+
+/* ---------------- Step indicators ---------------- */
+
+.setup-steps {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 6px;
+}
+
+.setup-step {
+    display: grid;
+    justify-items: center;
+    gap: 4px;
+    text-align: center;
+    font-size: 11px;
+    color: #94a3b8;
+    transition: color 0.2s ease;
+}
+
+.setup-step-dot {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    border: 1.5px solid #e2e8f0;
+    background: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.2s ease;
+}
+
+.setup-step.is-active {
+    color: #4338ca;
+    font-weight: 700;
+}
+
+.setup-step.is-active .setup-step-dot {
+    color: #ffffff;
+    border-color: transparent;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    box-shadow: 0 8px 16px -8px rgba(99, 102, 241, 0.9);
+}
+
+.setup-step.is-done {
+    color: #475569;
+}
+
+.setup-step.is-done .setup-step-dot {
+    color: #4338ca;
+    border-color: #c7d2fe;
+    background: var(--auth-soft, #eef2ff);
+}
+
+/* ---------------- Step panels ---------------- */
+
+.setup-panel {
+    display: none;
+}
+
+.setup-panel.is-active {
+    display: grid;
+    gap: 12px;
+    animation: setupPanelIn 0.3s ease both;
+}
+
+@keyframes setupPanelIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+.setup-panel-title {
+    font-size: 16px;
+    font-weight: 800;
+    color: var(--auth-text, #0f172a);
+}
+
+.setup-panel-text {
+    margin-top: -6px;
+    font-size: 12.5px;
+    color: var(--auth-muted, #64748b);
+}
+
+.setup-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+/* ---------------- Requirement checks ---------------- */
+
+.setup-checks {
+    list-style: none;
+    display: grid;
+    gap: 8px;
+}
+
+.setup-checks li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border: 1px solid var(--auth-border, #e2e8f0);
+    border-radius: 12px;
+    background: #f8fafc;
+}
+
+.setup-checks--compact li {
+    background: #ffffff;
+}
+
+.setup-check-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    color: #4338ca;
+    background: var(--auth-soft, #eef2ff);
+}
+
+.setup-check-icon svg {
+    width: 16px;
+    height: 16px;
+}
+
+.setup-check-text {
+    display: grid;
+    min-width: 0;
+    line-height: 1.6;
+}
+
+.setup-check-text strong {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #334155;
+}
+
+.setup-check-text small {
+    font-size: 11.5px;
+    color: #94a3b8;
+}
+
+/* ---------------- Note ---------------- */
+
+.setup-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 10px 12px;
+    border: 1px dashed #c7d2fe;
+    border-radius: 12px;
+    background: var(--auth-soft, #eef2ff);
+    font-size: 11.5px;
+    line-height: 1.8;
+    color: #475569;
+}
+
+.setup-note svg {
+    width: 16px;
+    height: 16px;
+    margin-top: 3px;
+    flex-shrink: 0;
+    color: var(--auth-primary, #6366f1);
+}
+
+/* ---------------- Actions ---------------- */
+
+/* Equal-width buttons; wrap to one column when space is short */
+.setup-actions {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 10px;
+}
+
+/* Final step always stacks its links */
+.setup-panel[data-setup-panel="4"] .setup-actions {
+    grid-template-columns: 1fr;
+}
+
+/* ---------------- Done screen ---------------- */
+
+.setup-done {
+    display: grid;
+    justify-items: center;
+    gap: 6px;
+    padding-top: 4px;
+    text-align: center;
+}
+
+.setup-done .setup-panel-text {
+    margin-top: 0;
+}
+
+.setup-done-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    margin-bottom: 4px;
+    color: #ffffff;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    box-shadow: 0 14px 28px -14px rgba(99, 102, 241, 0.95);
+}
+
+.setup-done-icon svg {
+    width: 26px;
+    height: 26px;
+}
+
+/* ---------------- Counter ---------------- */
+
+.setup-counter {
+    text-align: center;
+    font-size: 11.5px;
+    color: #94a3b8;
+}
+
+/* ---------------- Responsive ---------------- */
+
+@media (max-width: 560px) {
+    .setup-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 380px) {
+    .setup-steps {
+        gap: 2px;
+    }
+
+    .setup-step {
+        font-size: 10px;
+    }
+
+    .setup-step-dot {
+        width: 26px;
+        height: 26px;
+    }
+
+    .setup-checks li {
+        padding: 9px 10px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .setup-panel.is-active,
+    .setup-progress-bar,
+    .setup-step-dot {
+        animation: none;
+        transition: none;
+    }
+}

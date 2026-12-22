@@ -1,0 +1,85 @@
+/* =========================================================
+   Users Panel - Login code (OTP) page
+   Login code page specific styles
+   ========================================================= */
+
+.code-form {
+    gap: 18px;
+}
+
+.otp-group {
+    display: flex;
+    direction: ltr;
+    justify-content: center;
+    gap: 10px;
+    margin: 4px 0 2px;
+}
+
+.otp-input {
+    width: 52px;
+    height: 58px;
+    border: 1.5px solid var(--auth-border);
+    border-radius: 14px;
+    background: #f8fafc;
+    font-family: inherit;
+    font-size: 22px;
+    font-weight: 700;
+    text-align: center;
+    color: var(--auth-text);
+    transition: 0.2s ease;
+}
+
+.otp-input:focus {
+    outline: none;
+    border-color: var(--auth-primary);
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(14, 165, 233, 0.15);
+}
+
+.otp-input.is-filled {
+    border-color: #7dd3fc;
+    background: var(--auth-soft);
+}
+
+.code-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    font-size: 12px;
+    color: var(--auth-muted);
+}
+
+.code-timer strong {
+    color: #334155;
+    font-weight: 700;
+    direction: ltr;
+    display: inline-block;
+}
+
+.code-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 18px;
+}
+
+.code-actions .link-muted:hover {
+    color: var(--auth-primary-dark);
+    text-decoration: underline;
+}
+
+@media (max-width: 420px) {
+    .otp-group {
+        gap: 6px;
+    }
+
+    .otp-input {
+        width: 44px;
+        height: 52px;
+        font-size: 19px;
+    }
+}

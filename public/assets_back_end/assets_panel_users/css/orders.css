@@ -1,0 +1,17 @@
+/* =========================================================
+   Users Panel - Orders pages (list, shipping, delivered)
+   ========================================================= */
+
+.orders-filters {
+    padding: 14px 20px 0;
+}
+
+.filter-tabs .filter-tab {
+    display: inline-flex;
+    align-items: center;
+}
+
+.order-code {
+    font-weight: 700;
+    direction: ltr;
+}

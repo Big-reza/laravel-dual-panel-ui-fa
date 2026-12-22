@@ -1,0 +1,197 @@
+/* =========================================================
+   Users Panel - Dashboard page
+   User dashboard specific styles (welcome card, orders, quick access)
+   ========================================================= */
+
+.welcome-card {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 22px;
+    padding: 26px 28px;
+    border-radius: var(--panel-radius);
+    color: #ffffff;
+    background: linear-gradient(135deg, #0ea5e9 0%, #2563eb 100%);
+    box-shadow: 0 20px 40px -22px rgba(14, 165, 233, 0.75);
+}
+
+.welcome-card::before,
+.welcome-card::after {
+    content: '';
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.welcome-card::before {
+    top: -70px;
+    left: -40px;
+    width: 190px;
+    height: 190px;
+    background: rgba(255, 255, 255, 0.12);
+}
+
+.welcome-card::after {
+    right: -50px;
+    bottom: -80px;
+    width: 220px;
+    height: 220px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.welcome-card > * {
+    position: relative;
+    z-index: 1;
+}
+
+.welcome-text h2 {
+    margin-bottom: 4px;
+    font-size: 20px;
+    font-weight: 800;
+    line-height: 1.5;
+}
+
+.welcome-text p {
+    font-size: 13px;
+    color: #e0f2fe;
+}
+
+.welcome-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.welcome-actions .btn {
+    border-color: transparent;
+    background: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+    backdrop-filter: blur(6px);
+}
+
+.welcome-actions .btn:hover {
+    background: rgba(255, 255, 255, 0.26);
+}
+
+.welcome-actions .btn.btn-light {
+    background: #ffffff;
+    color: var(--panel-primary-dark);
+}
+
+.welcome-actions .btn.btn-light:hover {
+    background: #f0f9ff;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+    gap: 20px;
+    align-items: start;
+}
+
+.dashboard-card {
+    overflow: hidden;
+}
+
+.dashboard-note {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+    padding: 14px 18px;
+    border: 1px dashed #bae6fd;
+    border-radius: 14px;
+    background: #f0f9ff;
+    font-size: 12.5px;
+    color: var(--panel-primary-dark);
+}
+
+.dashboard-note svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
+/* Quick links list */
+
+.quick-links {
+    list-style: none;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.quick-links a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 11px 12px;
+    border: 1px solid var(--panel-border);
+    border-radius: 12px;
+    background: #f8fafc;
+    font-size: 13px;
+    font-weight: 500;
+    color: #334155;
+    transition: 0.2s ease;
+}
+
+.quick-links a:hover {
+    border-color: #bae6fd;
+    background: #f0f9ff;
+    color: var(--panel-primary-dark);
+    transform: translateX(-3px);
+}
+
+.quick-links .quick-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 11px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    color: var(--panel-primary-dark);
+    background: var(--panel-primary-soft);
+}
+
+.quick-links .quick-icon svg {
+    width: 18px;
+    height: 18px;
+}
+
+.quick-links .quick-arrow {
+    margin-inline-start: auto;
+    width: 16px;
+    height: 16px;
+    color: #94a3b8;
+}
+
+.orders-empty {
+    padding: 34px 20px;
+}
+
+.orders-empty .empty-icon {
+    width: 64px;
+    height: 64px;
+}
+
+@media (max-width: 1100px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .welcome-card {
+        padding: 20px;
+    }
+
+    .welcome-text h2 {
+        font-size: 17px;
+    }
+}

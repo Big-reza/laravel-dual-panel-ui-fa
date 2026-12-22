@@ -1,0 +1,53 @@
+/* =========================================================
+   Users Panel - Login page
+   User login page specific styles (options and forgot password link)
+   ========================================================= */
+
+.login-form {
+    gap: 15px;
+}
+
+.login-options {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: -2px;
+}
+
+.login-options .link-muted:hover {
+    color: var(--auth-primary-dark);
+    text-decoration: underline;
+}
+
+.login-form .auth-divider {
+    margin: 2px 0;
+}
+
+.login-help-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 14px;
+    padding: 12px 14px;
+    border: 1px dashed #bae6fd;
+    border-radius: 13px;
+    background: #f0f9ff;
+    font-size: 12px;
+    color: #0369a1;
+}
+
+.login-help-box svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+@media (max-width: 380px) {
+    .login-options {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

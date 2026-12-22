@@ -1,0 +1,4 @@
+.ship-item { display: flex; gap: 10px; align-items: flex-start; cursor: pointer; }
+.ship-item strong { font-size: 15px; }
+.ship-item span span { display: block; }
+.ship-item:has(input:not(:checked)) { opacity: 0.55; }

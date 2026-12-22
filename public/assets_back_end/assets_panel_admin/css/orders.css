@@ -1,0 +1,18 @@
+/* =========================================================
+   Admin Panel - Orders page
+   ========================================================= */
+
+.orders-filters {
+    padding: 14px 20px 0;
+}
+
+.order-code {
+    font-weight: 700;
+    direction: ltr;
+}
+
+.table-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
