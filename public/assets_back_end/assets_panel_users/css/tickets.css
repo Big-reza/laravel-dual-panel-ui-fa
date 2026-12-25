@@ -1,0 +1,579 @@
+/* =========================================================
+   Users Panel - Support tickets
+   Ticket list rows, ticket form, conversation thread
+   ========================================================= */
+
+.tickets-filters {
+    padding: 14px 20px 0;
+}
+
+.ticket-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.ticket-row {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 15px 20px;
+    transition: background 0.2s ease;
+}
+
+.ticket-row + .ticket-row {
+    border-top: 1px solid var(--panel-border);
+}
+
+.ticket-row:hover {
+    background: #fafbfd;
+}
+
+.ticket-row[hidden] {
+    display: none;
+}
+
+.ticket-icon {
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: var(--panel-primary-soft);
+    color: var(--panel-primary-dark);
+    flex-shrink: 0;
+}
+
+.ticket-icon svg {
+    width: 21px;
+    height: 21px;
+}
+
+.ticket-info {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    flex: 1;
+    line-height: 1.6;
+}
+
+.ticket-info strong {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--panel-text);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.ticket-info small {
+    font-size: 11.5px;
+    color: var(--panel-muted);
+}
+
+.ticket-code {
+    direction: ltr;
+}
+
+.ticket-meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+.ticket-priority {
+    font-size: 10.5px;
+    font-weight: 700;
+    padding: 2px 9px;
+    border-radius: 6px;
+}
+
+.ticket-priority.low {
+    color: #2c4f78;
+    background: #e8eff6;
+}
+
+.ticket-priority.normal {
+    color: #496381;
+    background: #f2f6fb;
+}
+
+.ticket-priority.high {
+    color: #942d24;
+    background: #fbf0ee;
+}
+
+.ticket-arrow {
+    width: 18px;
+    height: 18px;
+    color: #989d9a;
+    flex-shrink: 0;
+}
+
+/* ---------------- Create ticket form ---------------- */
+
+.ticket-form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    padding: 20px;
+}
+
+.ticket-form-grid .form-group.is-full {
+    grid-column: 1 / -1;
+}
+
+.ticket-upload {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 18px;
+    border: 1.5px dashed #cbdaec;
+    border-radius: 14px;
+    background: #f4f7fb;
+    color: #2c4f78;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.ticket-upload:hover {
+    border-color: var(--panel-primary);
+    background: #e8eff6;
+}
+
+.ticket-upload svg {
+    width: 20px;
+    height: 20px;
+}
+
+.ticket-upload input {
+    display: none;
+}
+
+.ticket-upload-note {
+    font-size: 11px;
+    color: #989d9a;
+}
+
+/* ---------------- Ticket conversation ---------------- */
+
+.ticket-detail-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+    padding: 18px 20px;
+    border-bottom: 1px solid var(--panel-border);
+}
+
+.ticket-detail-head h2 {
+    margin-bottom: 4px;
+    font-size: 15.5px;
+    font-weight: 700;
+}
+
+.ticket-detail-head small {
+    display: block;
+    font-size: 11.5px;
+    color: var(--panel-muted);
+}
+
+.ticket-detail-meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.thread {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 20px;
+    background: #f8f8f7;
+}
+
+.thread-msg {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    max-width: 78%;
+}
+
+.thread-msg .msg-bubble {
+    padding: 12px 15px;
+    border-radius: 16px 16px 16px 4px;
+    border: 1px solid var(--panel-border);
+    background: #ffffff;
+    font-size: 13px;
+    line-height: 1.9;
+    color: #3d413f;
+    box-shadow: 0 8px 18px -18px rgba(24, 27, 25, 0.4);
+}
+
+.thread-msg .msg-meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    color: var(--panel-muted);
+    padding: 0 4px;
+}
+
+.thread-msg.is-me {
+    align-self: flex-end;
+    align-items: flex-start;
+}
+
+.thread-msg.is-me .msg-bubble {
+    border-radius: 16px 16px 4px 16px;
+    border-color: #cbdaec;
+    background: #e8eff6;
+    color: #253b55;
+}
+
+.thread-msg .msg-author {
+    font-weight: 700;
+    color: #3d413f;
+}
+
+.thread-attachment {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    width: fit-content;
+    margin-top: 6px;
+    padding: 5px 10px;
+    border-radius: 9px;
+    background: #f1f2f0;
+    font-size: 11px;
+    font-weight: 600;
+    color: #525754;
+}
+
+.thread-attachment svg {
+    width: 14px;
+    height: 14px;
+}
+
+.reply-box {
+    padding: 18px 20px;
+    border-top: 1px solid var(--panel-border);
+}
+
+.reply-box .form-group {
+    margin-bottom: 10px;
+}
+
+.reply-box .form-textarea {
+    min-height: 100px;
+}
+
+.reply-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.reply-actions .btn-primary {
+    margin-inline-start: auto;
+}
+
+.ticket-side {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.ticket-info-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 18px 20px;
+    font-size: 12.5px;
+}
+
+.ticket-info-list div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.ticket-info-list span {
+    color: var(--panel-muted);
+}
+
+.ticket-info-list strong {
+    font-weight: 600;
+    color: #3d413f;
+    text-align: left;
+}
+
+.ticket-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 300px;
+    gap: 18px;
+    align-items: start;
+}
+
+@media (max-width: 992px) {
+    .ticket-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .ticket-form-grid {
+        grid-template-columns: 1fr;
+        padding: 16px;
+    }
+
+    .ticket-row {
+        flex-wrap: wrap;
+        padding: 14px;
+    }
+
+    .ticket-meta {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    .thread-msg {
+        max-width: 100%;
+    }
+
+    .thread {
+        padding: 14px;
+    }
+
+    .reply-box {
+        padding: 14px;
+    }
+}
+
+/* ---------------- Resolve bar, quoted reply and emoji ---------------- */
+
+.ticket-resolve {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin: 0 20px;
+    padding: 14px 16px;
+    border: 1px solid #bcd9c3;
+    border-radius: 14px;
+    background: #eef6f0;
+}
+
+.ticket-resolve-icon {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    border-radius: 11px;
+    background: #ddecdf;
+    color: #276139;
+    flex-shrink: 0;
+}
+
+.ticket-resolve-icon svg {
+    width: 19px;
+    height: 19px;
+}
+
+.ticket-resolve-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    flex: 1;
+    min-width: 180px;
+    line-height: 1.7;
+}
+
+.ticket-resolve-text strong {
+    font-size: 13px;
+    font-weight: 700;
+    color: #1f4f2e;
+}
+
+.ticket-resolve-text span {
+    font-size: 11.5px;
+    color: #276139;
+}
+
+.ticket-resolve .btn {
+    padding: 8px 14px;
+    font-size: 12px;
+}
+
+.reply-bar {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 10px;
+    padding: 9px 12px;
+    border: 1px solid #cbdaec;
+    border-radius: 11px;
+    background: #f4f7fb;
+    font-size: 12px;
+    color: #3d413f;
+}
+
+.reply-bar[hidden] {
+    display: none;
+}
+
+.reply-bar-icon {
+    width: 26px;
+    height: 26px;
+    display: grid;
+    place-items: center;
+    border-radius: 8px;
+    background: #e8eff6;
+    color: var(--panel-primary-dark);
+    flex-shrink: 0;
+}
+
+.reply-bar-icon svg {
+    width: 14px;
+    height: 14px;
+}
+
+.reply-bar-text {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.reply-bar-text b {
+    font-weight: 600;
+    color: #525754;
+}
+
+.reply-bar-close {
+    width: 26px;
+    height: 26px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    font-size: 18px;
+    line-height: 1;
+    color: #6b706d;
+    cursor: pointer;
+}
+
+.reply-bar-close:hover {
+    background: #e8eff6;
+    color: #942d24;
+}
+
+.msg-reply {
+    border: 0;
+    background: none;
+    padding: 0;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--panel-primary-dark);
+    cursor: pointer;
+}
+
+.msg-reply:hover {
+    text-decoration: underline;
+}
+
+.msg-quote {
+    display: block;
+    margin-bottom: 8px;
+    padding: 6px 10px;
+    border-inline-start: 3px solid rgba(55, 94, 137, 0.55);
+    border-radius: 8px;
+    background: rgba(55, 94, 137, 0.08);
+    font-size: 11.5px;
+    color: #525754;
+}
+
+/* Emoji picker inside the reply actions */
+.emoji-picker {
+    position: relative;
+}
+
+.emoji-picker summary {
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--panel-border);
+    border-radius: 11px;
+    background: #ffffff;
+    font-size: 18px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.emoji-picker summary::-webkit-details-marker {
+    display: none;
+}
+
+.emoji-picker summary:hover {
+    border-color: #cbdaec;
+    background: #f4f7fb;
+}
+
+.emoji-list {
+    position: absolute;
+    bottom: 48px;
+    inset-inline-start: 0;
+    z-index: 5;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4px;
+    padding: 8px;
+    border: 1px solid var(--panel-border);
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 18px 34px -20px rgba(24, 27, 25, 0.35);
+}
+
+.emoji-list button {
+    width: 34px;
+    height: 34px;
+    border: 0;
+    border-radius: 9px;
+    background: transparent;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.emoji-list button:hover {
+    background: #f4f7fb;
+}
+
+.reply-file {
+    max-width: 160px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 11px;
+    font-weight: 600;
+    color: #525754;
+}
+
+.reply-file[hidden] {
+    display: none;
+}
+
+@media (max-width: 640px) {
+    .ticket-resolve {
+        margin: 0 14px;
+    }
+}

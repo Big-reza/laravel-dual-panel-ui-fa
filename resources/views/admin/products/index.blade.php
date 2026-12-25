@@ -74,7 +74,7 @@
                         <td><span class="badge badge-success">فعال</span></td>
                         <td>
                             <div class="table-actions">
-                                <a href="{{ route('admin.products.create') }}" class="table-link">ویرایش</a>
+                                <a href="{{ route('admin.products.edit', ['id' => 1]) }}" class="table-link">ویرایش</a>
                                 <a href="#" class="table-link danger" data-toast="این بخش فقط ظاهر است">حذف</a>
                             </div>
                         </td>
@@ -101,7 +101,7 @@
                         <td><span class="badge badge-success">فعال</span></td>
                         <td>
                             <div class="table-actions">
-                                <a href="{{ route('admin.products.create') }}" class="table-link">ویرایش</a>
+                                <a href="{{ route('admin.products.edit', ['id' => 1]) }}" class="table-link">ویرایش</a>
                                 <a href="#" class="table-link danger" data-toast="این بخش فقط ظاهر است">حذف</a>
                             </div>
                         </td>
@@ -128,7 +128,7 @@
                         <td><span class="badge badge-danger">ناموجود</span></td>
                         <td>
                             <div class="table-actions">
-                                <a href="{{ route('admin.products.create') }}" class="table-link">ویرایش</a>
+                                <a href="{{ route('admin.products.edit', ['id' => 1]) }}" class="table-link">ویرایش</a>
                                 <a href="#" class="table-link danger" data-toast="این بخش فقط ظاهر است">حذف</a>
                             </div>
                         </td>
@@ -155,7 +155,7 @@
                         <td><span class="badge badge-success">فعال</span></td>
                         <td>
                             <div class="table-actions">
-                                <a href="{{ route('admin.products.create') }}" class="table-link">ویرایش</a>
+                                <a href="{{ route('admin.products.edit', ['id' => 1]) }}" class="table-link">ویرایش</a>
                                 <a href="#" class="table-link danger" data-toast="این بخش فقط ظاهر است">حذف</a>
                             </div>
                         </td>
@@ -182,7 +182,7 @@
                         <td><span class="badge badge-danger">ناموجود</span></td>
                         <td>
                             <div class="table-actions">
-                                <a href="{{ route('admin.products.create') }}" class="table-link">ویرایش</a>
+                                <a href="{{ route('admin.products.edit', ['id' => 1]) }}" class="table-link">ویرایش</a>
                                 <a href="#" class="table-link danger" data-toast="این بخش فقط ظاهر است">حذف</a>
                             </div>
                         </td>

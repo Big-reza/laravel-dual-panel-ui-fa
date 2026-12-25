@@ -1,0 +1,153 @@
+/* =========================================================
+   Admin Panel - Account page
+   Two column layout, summary card and password toggle
+   ========================================================= */
+
+.profile-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 300px;
+    gap: 18px;
+    align-items: start;
+}
+
+.profile-main {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    min-width: 0;
+}
+
+/* ---------------- Password input with show / hide button ---------------- */
+
+.input-wrap {
+    position: relative;
+}
+
+.input-wrap.has-toggle .form-input {
+    padding-inline-start: 42px;
+}
+
+.password-toggle {
+    position: absolute;
+    top: 50%;
+    inset-inline-start: 8px;
+    transform: translateY(-50%);
+    width: 30px;
+    height: 30px;
+    display: grid;
+    place-items: center;
+    border: 0;
+    border-radius: 6px;
+    background: transparent;
+    color: #989d9a;
+    transition: 0.2s ease;
+}
+
+.password-toggle:hover {
+    color: var(--admin-primary-dark);
+    background: var(--admin-primary-soft);
+}
+
+.password-toggle svg {
+    width: 17px;
+    height: 17px;
+}
+
+/* ---------------- Side column ---------------- */
+
+.account-side {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    min-width: 0;
+}
+
+.account-summary {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    padding: 22px 18px 18px;
+    text-align: center;
+}
+
+.account-avatar {
+    width: 68px;
+    height: 68px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 6px;
+    border-radius: 14px;
+    background: var(--admin-primary-dark);
+    color: #ffffff;
+    font-size: 26px;
+    font-weight: 800;
+}
+
+.account-summary strong {
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.account-summary > small {
+    font-size: 12px;
+    color: var(--admin-muted);
+}
+
+.account-meta {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 1px solid var(--admin-border);
+    text-align: start;
+}
+
+.account-meta div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 12px;
+}
+
+.account-meta span {
+    color: var(--admin-muted);
+}
+
+.account-meta b {
+    font-weight: 600;
+    color: #3d413f;
+}
+
+.perm-list {
+    list-style: none;
+    margin: 0;
+    padding: 12px 18px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 12.5px;
+    color: #3d413f;
+}
+
+.perm-list li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.perm-list svg {
+    width: 15px;
+    height: 15px;
+    color: #2f7447;
+    flex-shrink: 0;
+}
+
+@media (max-width: 900px) {
+    .profile-layout {
+        grid-template-columns: 1fr;
+    }
+}

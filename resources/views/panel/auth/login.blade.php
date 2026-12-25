@@ -49,7 +49,7 @@
                 <input type="checkbox" name="remember">
                 <span>مرا به خاطر بسپار</span>
             </label>
-            <a href="#" class="link-muted">رمز عبور را فراموش کرده‌اید؟</a>
+            <a href="{{ route('panel.login.forgot') }}" class="link-muted">رمز عبور را فراموش کرده‌اید؟</a>
         </div>
 
         <button type="button" class="btn btn-primary btn-block">ورود به حساب کاربری</button>

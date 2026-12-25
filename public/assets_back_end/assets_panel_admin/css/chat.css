@@ -2,7 +2,7 @@
 .chat { display: grid; grid-template-columns: 290px minmax(0, 1fr); height: calc(100vh - 230px); height: calc(100dvh - 230px); min-height: 420px; overflow: hidden; background: #fff; border: 1px solid var(--admin-border); border-radius: 10px; }
 .chat-list { overflow-y: auto; border-inline-end: 1px solid var(--admin-border); padding: 8px; }
 .chat-contact { display: flex; gap: 10px; padding: 10px; border-radius: 8px; }
-.chat-contact:hover { background: #f8fafc; }
+.chat-contact:hover { background: #f8f8f7; }
 .chat-contact.is-active { background: var(--admin-primary-soft); }
 .chat-avatar { width: 40px; height: 40px; flex-shrink: 0; display: grid; place-items: center; border-radius: 8px; background: var(--admin-primary-dark); color: #fff; font-weight: 700; }
 .chat-info { min-width: 0; flex: 1; }
@@ -12,7 +12,7 @@
 .chat-head { display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-bottom: 1px solid var(--admin-border); }
 .chat-back { display: none; font-size: 22px; padding: 0 6px; }
 /* column-reverse keeps the newest message in view without JavaScript */
-.chat-body { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column-reverse; gap: 10px; padding: 16px; background: #f8fafc; }
+.chat-body { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column-reverse; gap: 10px; padding: 16px; background: #f8f8f7; }
 .bubble { max-width: min(75%, 520px); align-self: flex-start; padding: 8px 14px; border-radius: 12px 4px 12px 12px; background: #fff; border: 1px solid var(--admin-border); font-size: 14px; overflow-wrap: anywhere; white-space: pre-line; }
 .bubble.is-mine { align-self: flex-end; border-radius: 4px 12px 12px 12px; background: var(--admin-primary-dark); border-color: var(--admin-primary-dark); color: #fff; }
 .bubble small { display: block; font-size: 10px; opacity: 0.7; }
@@ -31,6 +31,6 @@
 .chat-tool::-webkit-details-marker { display: none; }
 .chat-tool svg { width: 20px; height: 20px; }
 .emoji { position: relative; }
-.emoji-list { position: absolute; bottom: 48px; right: 0; z-index: 20; width: 232px; display: grid; grid-template-columns: repeat(6, 1fr); gap: 2px; padding: 8px; background: #fff; border: 1px solid var(--admin-border); border-radius: 10px; box-shadow: 0 12px 30px -16px rgba(15, 23, 42, 0.35); }
+.emoji-list { position: absolute; bottom: 48px; right: 0; z-index: 20; width: 232px; display: grid; grid-template-columns: repeat(6, 1fr); gap: 2px; padding: 8px; background: #fff; border: 1px solid var(--admin-border); border-radius: 10px; box-shadow: 0 12px 30px -16px rgba(24, 27, 25, 0.35); }
 .emoji-list button { font-size: 20px; padding: 4px 0; border-radius: 6px; }
-.emoji-list button:hover { background: #f1f5f9; }
+.emoji-list button:hover { background: #f1f2f0; }

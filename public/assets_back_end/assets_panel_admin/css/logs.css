@@ -1,0 +1,132 @@
+/* =========================================================
+   Admin Panel - System logs page
+   Log tabs, dark log viewer, level filter
+   ========================================================= */
+
+.logs-card {
+    overflow: hidden;
+}
+
+.log-panel[hidden] {
+    display: none;
+}
+
+.log-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 14px 20px;
+    border-bottom: 1px solid var(--admin-border);
+}
+
+.log-meta {
+    font-size: 12px;
+    color: var(--admin-muted);
+}
+
+.log-level {
+    max-width: 190px;
+    padding: 8px 12px;
+    font-size: 12px;
+}
+
+.log-viewer {
+    margin: 0;
+    padding: 18px 20px;
+    max-height: 460px;
+    overflow: auto;
+    background: #1d1f1e;
+    color: #d1d4d1;
+    font-family: ui-monospace, Consolas, monospace;
+    font-size: 12px;
+    line-height: 2;
+    text-align: left;
+    white-space: pre-wrap;
+    word-break: break-word;
+    direction: ltr;
+}
+
+.log-line {
+    display: block;
+    padding: 2px 8px;
+    border-inline-start: 3px solid transparent;
+    border-radius: 6px;
+}
+
+.log-line[hidden] {
+    display: none;
+}
+
+.log-line[data-level='error'] {
+    color: #e3a29a;
+    background: rgba(196, 70, 58, 0.09);
+    border-color: #c4463a;
+}
+
+.log-line[data-level='warning'] {
+    color: #fcd34d;
+    background: rgba(245, 158, 11, 0.09);
+    border-color: #f59e0b;
+}
+
+.log-line[data-level='info'] {
+    color: #6a9c83;
+    border-color: #35694f;
+}
+
+/* Table based panels */
+.log-panel .table {
+    min-width: 640px;
+}
+
+.log-command {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 8px;
+    background: #f1f2f0;
+    font-family: ui-monospace, Consolas, monospace;
+    font-size: 11.5px;
+    color: #525754;
+    direction: ltr;
+}
+
+.order-code {
+    font-weight: 700;
+    direction: ltr;
+}
+
+.log-profit {
+    font-weight: 700;
+    color: #276139;
+}
+
+.log-loss {
+    font-weight: 700;
+    color: #942d24;
+}
+
+@media (max-width: 640px) {
+    .log-toolbar {
+        padding: 12px 14px;
+    }
+
+    .log-viewer {
+        padding: 14px;
+        font-size: 11px;
+    }
+}
+
+/* Tabs and level filter without JavaScript */
+.filter-tabs label.filter-tab { cursor: pointer; }
+.filter-tabs input { position: absolute; opacity: 0; pointer-events: none; }
+.filter-tab:has(input:checked) { color: #fff; border-color: transparent; background: var(--admin-primary-dark); }
+.filter-tab:has(input:focus-visible) { outline: 2px solid var(--admin-primary); outline-offset: 2px; }
+.logs-card:not(:has(input[value="laravel"]:checked)) [data-log-panel="laravel"] { display: none; }
+.logs-card:not(:has(input[value="commands"]:checked)) [data-log-panel="commands"] { display: none; }
+.logs-card:not(:has(input[value="ip"]:checked)) [data-log-panel="ip"] { display: none; }
+.logs-card:not(:has(input[value="profit"]:checked)) [data-log-panel="profit"] { display: none; }
+.logs-card:has([data-log-level] option[value="error"]:checked) .log-line:not([data-level="error"]) { display: none; }
+.logs-card:has([data-log-level] option[value="warning"]:checked) .log-line:not([data-level="warning"]) { display: none; }
+.logs-card:has([data-log-level] option[value="info"]:checked) .log-line:not([data-level="info"]) { display: none; }

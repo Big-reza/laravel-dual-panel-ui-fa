@@ -5,11 +5,16 @@
     $topAvatar = data_get($topUser, 'avatar'); // Path inside the public storage disk
 @endphp
 <header class="panel-topbar">
-    <button type="button" class="menu-toggle" data-sidebar-toggle aria-label="نمایش منو" title="نمایش منو">
+    <label for="navDrawer" class="menu-toggle toggle-mobile" tabindex="0" role="button" aria-label="نمایش منو" title="نمایش منو">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
             <path d="M4 6h16M4 12h16M4 18h16"/>
         </svg>
-    </button>
+    </label>
+    <label for="sidebarHidden" class="menu-toggle toggle-desktop" tabindex="0" role="button" aria-label="نمایش منو" title="نمایش منو">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+    </label>
 
     <div class="topbar-title">
         <span>@yield('page-title', 'داشبورد')</span>
@@ -17,14 +22,14 @@
     </div>
 
     <div class="topbar-actions">
-        <div class="notif-menu" data-dropdown>
-            <button type="button" class="icon-btn" data-dropdown-toggle aria-label="اعلان‌ها" aria-expanded="false" title="اعلان‌ها">
+        <details class="notif-menu" name="topMenu" data-dropdown>
+            <summary class="icon-btn" aria-label="اعلان‌ها" title="اعلان‌ها">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/>
                     <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
                 </svg>
                 <span class="dot"></span>
-            </button>
+            </summary>
             <div class="notif-panel" data-dropdown-menu>
                 <div class="notif-head">
                     <strong>اعلان‌ها</strong>
@@ -62,10 +67,10 @@
                 </ul>
                 <a href="#" class="notif-all">مشاهده همه اعلان‌ها</a>
             </div>
-        </div>
+        </details>
 
-        <div class="user-menu" data-dropdown>
-            <button type="button" class="user-chip" data-dropdown-toggle>
+        <details class="user-menu" name="topMenu" data-dropdown>
+            <summary class="user-chip">
                             <span class="user-avatar">
                                 @if ($topAvatar)
                                     <img src="{{ asset('storage/' . $topAvatar) }}" alt="">
@@ -80,12 +85,13 @@
                 <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M6 9l6 6 6-6"/>
                 </svg>
-            </button>
+            </summary>
             <div class="dropdown-menu" data-dropdown-menu>
+                <a href="{{ route('admin.profile') }}">حساب کاربری</a>
                 <a href="{{ route('admin.contacts') }}">پیام‌های تماس</a>
                 <a href="{{ route('home') }}">صفحه اصلی سایت</a>
                 <a href="{{ route('admin.login') }}" class="danger">خروج از حساب</a>
             </div>
-        </div>
+        </details>
     </div>
 </header>

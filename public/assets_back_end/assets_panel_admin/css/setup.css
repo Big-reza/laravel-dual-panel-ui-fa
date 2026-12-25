@@ -25,7 +25,7 @@ body.setup-page .auth-card {
 .setup-progress {
     height: 6px;
     border-radius: 99px;
-    background: #e2e8f0;
+    background: #e3e4e1;
     overflow: hidden;
 }
 
@@ -33,7 +33,7 @@ body.setup-page .auth-card {
     width: 25%;
     height: 100%;
     border-radius: inherit;
-    background: linear-gradient(90deg, #6366f1, #8b5cf6, #22d3ee);
+    background: #3d7a5e;
     transition: width 0.3s ease;
 }
 
@@ -52,7 +52,7 @@ body.setup-page .auth-card {
     gap: 4px;
     text-align: center;
     font-size: 11px;
-    color: #94a3b8;
+    color: #989d9a;
     transition: color 0.2s ease;
 }
 
@@ -62,7 +62,7 @@ body.setup-page .auth-card {
     border-radius: 50%;
     display: grid;
     place-items: center;
-    border: 1.5px solid #e2e8f0;
+    border: 1.5px solid #e3e4e1;
     background: #ffffff;
     font-size: 12px;
     font-weight: 700;
@@ -70,25 +70,25 @@ body.setup-page .auth-card {
 }
 
 .setup-step.is-active {
-    color: #4338ca;
+    color: #2f6148;
     font-weight: 700;
 }
 
 .setup-step.is-active .setup-step-dot {
     color: #ffffff;
     border-color: transparent;
-    background: linear-gradient(135deg, #6366f1, #8b5cf6);
-    box-shadow: 0 8px 16px -8px rgba(99, 102, 241, 0.9);
+    background: #3d7a5e;
+    box-shadow: 0 8px 16px -8px rgba(61, 122, 94, 0.9);
 }
 
 .setup-step.is-done {
-    color: #475569;
+    color: #525754;
 }
 
 .setup-step.is-done .setup-step-dot {
-    color: #4338ca;
-    border-color: #c7d2fe;
-    background: var(--auth-soft, #eef2ff);
+    color: #2f6148;
+    border-color: #d6e5dc;
+    background: var(--auth-soft, #eff5f1);
 }
 
 /* ---------------- Step panels ---------------- */
@@ -118,13 +118,13 @@ body.setup-page .auth-card {
 .setup-panel-title {
     font-size: 16px;
     font-weight: 800;
-    color: var(--auth-text, #0f172a);
+    color: var(--auth-text, #1d1f1e);
 }
 
 .setup-panel-text {
     margin-top: -6px;
     font-size: 12.5px;
-    color: var(--auth-muted, #64748b);
+    color: var(--auth-muted, #6b706d);
 }
 
 .setup-row {
@@ -146,9 +146,9 @@ body.setup-page .auth-card {
     align-items: center;
     gap: 10px;
     padding: 10px 12px;
-    border: 1px solid var(--auth-border, #e2e8f0);
+    border: 1px solid var(--auth-border, #e3e4e1);
     border-radius: 12px;
-    background: #f8fafc;
+    background: #f8f8f7;
 }
 
 .setup-checks--compact li {
@@ -162,8 +162,8 @@ body.setup-page .auth-card {
     display: grid;
     place-items: center;
     flex-shrink: 0;
-    color: #4338ca;
-    background: var(--auth-soft, #eef2ff);
+    color: #2f6148;
+    background: var(--auth-soft, #eff5f1);
 }
 
 .setup-check-icon svg {
@@ -180,12 +180,12 @@ body.setup-page .auth-card {
 .setup-check-text strong {
     font-size: 12.5px;
     font-weight: 700;
-    color: #334155;
+    color: #3d413f;
 }
 
 .setup-check-text small {
     font-size: 11.5px;
-    color: #94a3b8;
+    color: #989d9a;
 }
 
 /* ---------------- Note ---------------- */
@@ -195,12 +195,12 @@ body.setup-page .auth-card {
     align-items: flex-start;
     gap: 8px;
     padding: 10px 12px;
-    border: 1px dashed #c7d2fe;
+    border: 1px dashed #d6e5dc;
     border-radius: 12px;
-    background: var(--auth-soft, #eef2ff);
+    background: var(--auth-soft, #eff5f1);
     font-size: 11.5px;
     line-height: 1.8;
-    color: #475569;
+    color: #525754;
 }
 
 .setup-note svg {
@@ -208,7 +208,7 @@ body.setup-page .auth-card {
     height: 16px;
     margin-top: 3px;
     flex-shrink: 0;
-    color: var(--auth-primary, #6366f1);
+    color: var(--auth-primary, #3d7a5e);
 }
 
 /* ---------------- Actions ---------------- */
@@ -247,8 +247,8 @@ body.setup-page .auth-card {
     place-items: center;
     margin-bottom: 4px;
     color: #ffffff;
-    background: linear-gradient(135deg, #6366f1, #8b5cf6);
-    box-shadow: 0 14px 28px -14px rgba(99, 102, 241, 0.95);
+    background: #3d7a5e;
+    box-shadow: 0 14px 28px -14px rgba(61, 122, 94, 0.95);
 }
 
 .setup-done-icon svg {
@@ -261,7 +261,7 @@ body.setup-page .auth-card {
 .setup-counter {
     text-align: center;
     font-size: 11.5px;
-    color: #94a3b8;
+    color: #989d9a;
 }
 
 /* ---------------- Responsive ---------------- */

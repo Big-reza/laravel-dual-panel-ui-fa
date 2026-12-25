@@ -26,15 +26,15 @@
     padding: 0 14px;
     border-right: 1px solid var(--auth-border);
     border-radius: 12px 0 0 12px;
-    background: #f1f5f9;
+    background: #f1f2f0;
     font-size: 13px;
     font-weight: 700;
-    color: #334155;
+    color: #3d413f;
     direction: ltr;
 }
 
 .phone-input:focus-within .phone-prefix {
-    border-right-color: #7dd3fc;
+    border-right-color: #6290c5;
 }
 
 .mobile-login-note {
@@ -42,9 +42,9 @@
     align-items: flex-start;
     gap: 10px;
     padding: 12px 14px;
-    border: 1px dashed #bae6fd;
+    border: 1px dashed #cbdaec;
     border-radius: 13px;
-    background: #f0f9ff;
+    background: #f4f7fb;
     font-size: 12px;
     color: var(--auth-primary-dark);
 }

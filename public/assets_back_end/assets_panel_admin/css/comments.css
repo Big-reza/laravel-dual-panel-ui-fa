@@ -1,0 +1,13 @@
+/* =========================================================
+   Admin Panel - Product comments
+   Reuses comment styles from blog.css, adds rating row
+   ========================================================= */
+
+.comment-rating {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 14px;
+    letter-spacing: 2px;
+    color: #f59e0b;
+    line-height: 1;
+}

@@ -31,11 +31,11 @@
     gap: 10px;
     margin-top: 14px;
     padding: 12px 14px;
-    border: 1px dashed #bae6fd;
+    border: 1px dashed #cbdaec;
     border-radius: 13px;
-    background: #f0f9ff;
+    background: #f4f7fb;
     font-size: 12px;
-    color: #0369a1;
+    color: #2c4f78;
 }
 
 .login-help-box svg {

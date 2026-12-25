@@ -1,0 +1,312 @@
+/* =========================================================
+   Admin Panel - Order details page
+   Summary side column, status steps and totals
+   ========================================================= */
+
+.order-detail-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    gap: 18px;
+    align-items: start;
+}
+
+.order-detail-main,
+.order-detail-side {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    min-width: 0;
+}
+
+/* ---------------- Status selector ---------------- */
+
+.order-status-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--admin-border);
+}
+
+.order-status-bar label {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #3d413f;
+}
+
+.order-status-bar .form-select {
+    width: auto;
+    min-width: 190px;
+}
+
+/* ---------------- Progress steps ---------------- */
+
+.order-steps {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+    padding: 18px 20px 20px;
+    margin: 0;
+}
+
+.order-steps li {
+    position: relative;
+    padding-top: 34px;
+    text-align: center;
+    font-size: 11.5px;
+    color: var(--admin-muted);
+}
+
+.order-steps li small {
+    display: block;
+    margin-top: 2px;
+    font-size: 10.5px;
+    font-weight: 400;
+    color: #989d9a;
+}
+
+.order-steps li::before {
+    content: '';
+    position: absolute;
+    top: 8px;
+    right: 50%;
+    transform: translateX(50%);
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 2px solid #d1d4d1;
+    background: #ffffff;
+    z-index: 1;
+}
+
+.order-steps li::after {
+    content: '';
+    position: absolute;
+    top: 17px;
+    left: calc(50% + 12px); /* line goes back to the previous step (right side) */
+    width: calc(100% - 16px);
+    height: 2px;
+    background: #e3e4e1;
+}
+
+.order-steps li:first-child::after {
+    display: none;
+}
+
+.order-steps li.is-done,
+.order-steps li.is-current {
+    color: #3d413f;
+    font-weight: 700;
+}
+
+.order-steps li.is-done::before {
+    border-color: var(--admin-primary);
+    background: var(--admin-primary);
+}
+
+.order-steps li.is-done::after {
+    background: var(--admin-primary);
+}
+
+.order-steps li.is-current::before {
+    border-color: var(--admin-primary);
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(61, 122, 94, 0.18);
+}
+
+/* ---------------- Items table ---------------- */
+
+.order-table th,
+.order-table td {
+    padding: 12px 20px;
+}
+
+.order-prod {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.order-prod-icon {
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 8px;
+    color: var(--admin-primary-dark);
+    background: var(--admin-primary-soft);
+}
+
+.order-prod-icon svg {
+    width: 18px;
+    height: 18px;
+}
+
+.order-prod-info {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.6;
+}
+
+.order-prod-info strong {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #2a2d2b;
+}
+
+.order-prod-info small {
+    font-size: 11px;
+    color: var(--admin-muted);
+}
+
+/* ---------------- Totals ---------------- */
+
+.order-totals {
+    list-style: none;
+    margin: 0;
+    padding: 8px 20px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 13px;
+}
+
+.order-totals li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    color: #525754;
+}
+
+.order-totals li span {
+    color: var(--admin-muted);
+    font-size: 12.5px;
+}
+
+.order-totals li.is-total {
+    margin-top: 2px;
+    padding-top: 10px;
+    border-top: 1px solid var(--admin-border);
+    font-weight: 700;
+}
+
+.order-totals li.is-total span {
+    color: var(--admin-text);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.order-totals li.is-total b {
+    font-size: 15px;
+    color: var(--admin-primary-dark);
+}
+
+/* ---------------- Side column ---------------- */
+
+.order-detail-side .card {
+    overflow: hidden;
+}
+
+.side-block {
+    padding: 16px 18px;
+}
+
+.side-block h3 {
+    margin-bottom: 10px;
+    font-size: 13.5px;
+    font-weight: 700;
+}
+
+.kv {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 12.5px;
+}
+
+.kv-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.kv-row span {
+    flex-shrink: 0;
+    color: var(--admin-muted);
+}
+
+.kv-row b {
+    min-width: 0;
+    font-weight: 600;
+    color: #3d413f;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+.side-text {
+    margin: 8px 0;
+    font-size: 12.5px;
+    line-height: 1.9;
+    color: #525754;
+}
+
+.side-links {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid var(--admin-border);
+}
+
+.side-form {
+    padding: 0 18px 18px;
+    grid-template-columns: 1fr;
+}
+
+.side-inline {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.side-inline .form-input {
+    flex: 1;
+    min-width: 0;
+}
+
+.side-inline .btn {
+    padding: 8px 12px;
+}
+
+@media (max-width: 900px) {
+    .order-detail-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 560px) {
+    .order-steps {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        row-gap: 16px;
+    }
+
+    .order-steps li::after {
+        display: none;
+    }
+
+    .order-status-bar {
+        padding: 14px;
+    }
+
+    .order-status-bar .form-select {
+        min-width: 0;
+        flex: 1;
+    }
+}

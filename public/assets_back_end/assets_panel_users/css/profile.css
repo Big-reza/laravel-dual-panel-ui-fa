@@ -1,0 +1,199 @@
+/* =========================================================
+   Users Panel - Profile page
+   Account summary card, password toggle and disabled fields
+   ========================================================= */
+
+.profile-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 300px;
+    gap: 20px;
+    align-items: start;
+}
+
+.profile-main {
+    min-width: 0;
+}
+
+/* Disabled inputs keep a readable look with a muted hint */
+.profile-main .form-input:disabled {
+    color: #6b706d;
+    background: #f1f2f0;
+    cursor: not-allowed;
+    border-style: dashed;
+}
+
+/* Password input with show / hide button */
+.input-wrap {
+    position: relative;
+}
+
+.input-wrap.has-toggle .form-input {
+    padding-inline-start: 42px;
+}
+
+.password-toggle {
+    position: absolute;
+    top: 50%;
+    inset-inline-start: 8px;
+    transform: translateY(-50%);
+    width: 30px;
+    height: 30px;
+    display: grid;
+    place-items: center;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: #989d9a;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.password-toggle:hover {
+    color: var(--panel-primary-dark);
+    background: var(--panel-primary-soft);
+}
+
+.password-toggle svg {
+    width: 17px;
+    height: 17px;
+}
+
+.password-toggle.is-visible {
+    color: var(--panel-primary-dark);
+}
+
+/* ---------------- Account summary side card ---------------- */
+
+.profile-side {
+    position: sticky;
+    top: 90px;
+}
+
+.profile-summary {
+    overflow: hidden;
+    padding: 0 18px 18px;
+    text-align: center;
+}
+
+.profile-cover {
+    height: 74px;
+    margin: 0 -18px 0;
+    background: #406794;
+}
+
+.profile-avatar-lg {
+    width: 78px;
+    height: 78px;
+    margin: -39px auto 10px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    border: 4px solid #ffffff;
+    background: #e8eff6;
+    color: var(--panel-primary-dark);
+    font-size: 28px;
+    font-weight: 800;
+    box-shadow: 0 12px 24px -14px rgba(55, 94, 137, 0.7);
+}
+
+.profile-summary h2 {
+    font-size: 15px;
+    font-weight: 800;
+    color: var(--panel-text);
+}
+
+.profile-member {
+    display: block;
+    margin-top: 2px;
+    font-size: 11.5px;
+    color: var(--panel-muted);
+}
+
+.profile-meta {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin: 16px 0 0;
+    padding: 14px 0;
+    border-top: 1px solid var(--panel-border);
+    border-bottom: 1px solid var(--panel-border);
+    text-align: start;
+    font-size: 12.5px;
+    color: #3d413f;
+}
+
+.profile-meta li {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.meta-dot {
+    width: 22px;
+    height: 22px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.meta-dot svg {
+    width: 12px;
+    height: 12px;
+}
+
+.meta-dot.is-ok {
+    color: #276139;
+    background: #eef6f0;
+}
+
+.meta-dot.is-off {
+    color: #942d24;
+    background: #fbf0ee;
+}
+
+.profile-mini-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    margin: 14px 0;
+}
+
+.profile-mini-stats div {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 10px 4px;
+    border-radius: 11px;
+    background: #f8f8f7;
+    border: 1px solid var(--panel-border);
+}
+
+.profile-mini-stats strong {
+    font-size: 12.5px;
+    font-weight: 800;
+    color: var(--panel-primary-dark);
+}
+
+.profile-mini-stats span {
+    font-size: 10.5px;
+    color: var(--panel-muted);
+}
+
+@media (max-width: 992px) {
+    .profile-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-side {
+        position: static;
+        order: -1;
+    }
+}
+
+@media (max-width: 640px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+}

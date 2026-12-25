@@ -1,2 +1,116 @@
-.notice { margin-top: 8px; padding: 12px 14px; border: 1px solid var(--panel-border); border-radius: 8px; font-size: 14px; }
-.notice.is-new { border-inline-start: 3px solid var(--panel-primary); background: var(--panel-primary-soft); font-weight: 700; }
+/* =========================================================
+   Users Panel - Notifications page
+   Filter tabs, unread rows and mark as read button
+   ========================================================= */
+
+.notif-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+}
+
+.notif-page-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.notif-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 14px 16px;
+    border: 1px solid var(--panel-border);
+    border-radius: 14px;
+    background: #ffffff;
+    box-shadow: var(--panel-shadow);
+}
+
+.notif-row.is-unread {
+    border-color: #cbdaec;
+    background: #f4f7fb;
+}
+
+.notif-row[hidden] {
+    display: none;
+}
+
+.notif-icon {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 11px;
+    background: #e8eff6;
+    color: #2c4f78;
+}
+
+.notif-icon svg {
+    width: 19px;
+    height: 19px;
+}
+
+.notif-icon.tone-indigo { background: #e8eff7; color: #496381; }
+.notif-icon.tone-green { background: #ddecdf; color: #276139; }
+.notif-icon.tone-amber { background: #fef3c7; color: #b45309; }
+
+.notif-row-body {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    line-height: 1.7;
+}
+
+.notif-row-body strong {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--panel-text);
+}
+
+.notif-row-body p {
+    font-size: 12px;
+    color: #525754;
+}
+
+.notif-row-body small {
+    font-size: 11px;
+    color: var(--panel-muted);
+}
+
+.notif-mark {
+    flex-shrink: 0;
+    padding: 6px 10px;
+    border-radius: 8px;
+    background: var(--panel-primary-soft);
+    color: var(--panel-primary-dark);
+    font-size: 11px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.notif-mark:hover {
+    background: #cbdaec;
+}
+
+.notif-mark[hidden] {
+    display: none;
+}
+
+@media (max-width: 560px) {
+    .notif-row {
+        flex-wrap: wrap;
+        padding: 12px;
+    }
+
+    .notif-mark {
+        order: 3;
+        margin-inline-start: 52px;
+    }
+}

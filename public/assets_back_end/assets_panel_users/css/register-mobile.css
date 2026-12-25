@@ -26,15 +26,15 @@
     padding: 0 14px;
     border-right: 1px solid var(--auth-border);
     border-radius: 12px 0 0 12px;
-    background: #f1f5f9;
+    background: #f1f2f0;
     font-size: 13px;
     font-weight: 700;
-    color: #334155;
+    color: #3d413f;
     direction: ltr;
 }
 
 .phone-input:focus-within .phone-prefix {
-    border-right-color: #7dd3fc;
+    border-right-color: #6290c5;
 }
 
 /* Registration steps (1-2-3) */
@@ -55,10 +55,10 @@
     padding: 10px 6px;
     border: 1px solid var(--auth-border);
     border-radius: 12px;
-    background: #f8fafc;
+    background: #f8f8f7;
     font-size: 11px;
     text-align: center;
-    color: #94a3b8;
+    color: #989d9a;
 }
 
 .register-steps li span {
@@ -69,20 +69,20 @@
     place-items: center;
     font-size: 11px;
     font-weight: 700;
-    color: #64748b;
-    background: #e2e8f0;
+    color: #6b706d;
+    background: #e3e4e1;
 }
 
 .register-steps li.is-active {
-    border-color: #7dd3fc;
-    background: #f0f9ff;
+    border-color: #6290c5;
+    background: #f4f7fb;
     color: var(--auth-primary-dark);
     font-weight: 600;
 }
 
 .register-steps li.is-active span {
     color: #ffffff;
-    background: linear-gradient(135deg, #0ea5e9, #2563eb);
+    background: #406794;
 }
 
 .register-mobile-note {
@@ -90,9 +90,9 @@
     align-items: flex-start;
     gap: 10px;
     padding: 12px 14px;
-    border: 1px dashed #bae6fd;
+    border: 1px dashed #cbdaec;
     border-radius: 13px;
-    background: #f0f9ff;
+    background: #f4f7fb;
     font-size: 12px;
     color: var(--auth-primary-dark);
 }

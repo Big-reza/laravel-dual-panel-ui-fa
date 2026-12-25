@@ -1,0 +1,280 @@
+/* =========================================================
+   Admin Panel - Profit report page
+   Summary cards, CSS bar chart, ranked lists
+   ========================================================= */
+
+.profit-head-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.profit-periods {
+    display: inline-flex;
+    gap: 4px;
+    padding: 4px;
+    border: 1px solid var(--admin-border);
+    border-radius: 10px;
+    background: #ffffff;
+}
+
+.profit-periods span {
+    display: block;
+    cursor: pointer;
+    padding: 6px 13px;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    color: #6b706d;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.profit-periods span:hover {
+    color: var(--admin-primary-dark);
+    background: var(--admin-primary-soft);
+}
+
+.profit-periods input:checked + span {
+    color: #ffffff;
+    background: var(--admin-primary-dark);
+}
+
+/* Stat card color variants */
+.stat-card.profit .stat-icon {
+    color: #276139;
+    background: #eef6f0;
+}
+
+.stat-card.sky .stat-icon {
+    color: #285540;
+    background: #e7f0ea;
+}
+
+.stat-card.amber .stat-icon {
+    color: #b45309;
+    background: #fffbeb;
+}
+
+/* ---------------- Chart ---------------- */
+
+.profit-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    gap: 18px;
+    align-items: start;
+    margin-bottom: 18px;
+}
+
+.profit-chart {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 10px;
+    height: 230px;
+    padding: 20px 20px 0;
+}
+
+.chart-col {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    height: 100%;
+    min-width: 0;
+}
+
+.chart-col .chart-bar {
+    width: 100%;
+    max-width: 36px;
+    border-radius: 8px 8px 3px 3px;
+    background: #6a9c83;
+    transition: height 0.4s ease, filter 0.2s ease;
+    animation: chartGrow 0.6s ease both;
+}
+
+.chart-col:hover .chart-bar {
+    filter: brightness(1.1);
+}
+
+.chart-col.is-highlight .chart-bar {
+    background: #4a8a6c;
+}
+
+.chart-col .chart-label {
+    font-size: 10.5px;
+    color: var(--admin-muted);
+    white-space: nowrap;
+}
+
+@keyframes chartGrow {
+    from {
+        height: 0;
+    }
+}
+
+/* Bar heights (percent of chart area) */
+.chart-bar.h-30 { height: 30%; }
+.chart-bar.h-38 { height: 38%; }
+.chart-bar.h-45 { height: 45%; }
+.chart-bar.h-52 { height: 52%; }
+.chart-bar.h-58 { height: 58%; }
+.chart-bar.h-64 { height: 64%; }
+.chart-bar.h-70 { height: 70%; }
+.chart-bar.h-76 { height: 76%; }
+.chart-bar.h-82 { height: 82%; }
+.chart-bar.h-88 { height: 88%; }
+.chart-bar.h-94 { height: 94%; }
+
+.chart-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 14px 20px;
+    border-top: 1px solid var(--admin-border);
+    font-size: 11.5px;
+    color: var(--admin-muted);
+}
+
+.chart-legend {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.chart-legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.chart-legend i {
+    width: 10px;
+    height: 10px;
+    border-radius: 3px;
+    background: var(--admin-primary);
+}
+
+.chart-legend i.sky {
+    background: #35694f;
+}
+
+/* ---------------- Ranked lists ---------------- */
+
+.rank-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 18px 20px;
+}
+
+.rank-item {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.rank-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 12.5px;
+}
+
+.rank-head span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #3d413f;
+    font-weight: 600;
+}
+
+.rank-head .rank-num {
+    width: 22px;
+    height: 22px;
+    display: grid;
+    place-items: center;
+    border-radius: 6px;
+    background: var(--admin-primary-soft);
+    color: var(--admin-primary-dark);
+    font-size: 10.5px;
+    font-weight: 700;
+}
+
+.rank-head strong {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--admin-text);
+    white-space: nowrap;
+}
+
+.rank-track {
+    height: 7px;
+    border-radius: 99px;
+    background: #f1f2f0;
+    overflow: hidden;
+}
+
+.rank-fill {
+    height: 100%;
+    border-radius: 99px;
+    background: #3d7a5e;
+}
+
+.rank-fill.sky {
+    background: #35694f;
+}
+
+.rank-fill.w-90 { width: 90%; }
+.rank-fill.w-76 { width: 76%; }
+.rank-fill.w-64 { width: 64%; }
+.rank-fill.w-52 { width: 52%; }
+.rank-fill.w-40 { width: 40%; }
+
+.profit-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 12px 16px;
+    border: 1px dashed #d6e5dc;
+    border-radius: 10px;
+    background: #eff5f1;
+    font-size: 12px;
+    line-height: 1.9;
+    color: #2f6148;
+}
+
+.profit-note svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+@media (max-width: 992px) {
+    .profit-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .profit-chart {
+        height: 180px;
+        gap: 6px;
+        padding: 14px 10px 0;
+    }
+
+    .chart-col .chart-label {
+        font-size: 9px;
+    }
+}
+
+.profit-periods input { position: absolute; opacity: 0; pointer-events: none; }
+.profit-periods input:focus-visible + span { outline: 2px solid var(--admin-primary); outline-offset: 1px; }

@@ -5,15 +5,18 @@
 </head>
 <body class="users-panel">
 
-    {{-- Applies the saved sidebar size before first paint, so the page does not jump --}}
+    {{-- Layout switches: CSS reads these, so the menu works without JavaScript --}}
+    <input type="checkbox" class="layout-switch" id="navDrawer" tabindex="-1" aria-hidden="true">
+    <input type="checkbox" class="layout-switch" id="sidebarWide" tabindex="-1" aria-hidden="true">
+    <input type="checkbox" class="layout-switch" id="sidebarHidden" tabindex="-1" aria-hidden="true">
+
+    {{-- Optional: restores the saved menu size before the menu is drawn --}}
     <script>
-        (function () {
-            var state = null;
-            try { state = localStorage.getItem('usersPanelSidebarStateV2'); } catch (e) {}
-            if (window.innerWidth > 1024) {
-                document.body.classList.add('sidebar-' + (state || 'mini'));
-            }
-        })();
+        try {
+            ['sidebarWide', 'sidebarHidden'].forEach(function (id) {
+                document.getElementById(id).checked = localStorage.getItem('usersSidebar.' + id) === '1';
+            });
+        } catch (e) {}
     </script>
 
     <div class="panel-shell">
@@ -21,7 +24,7 @@
         @include('panel.partials.sidebar')
 
         {{-- Mobile overlay --}}
-        <div class="panel-overlay" data-sidebar-overlay></div>
+        <label for="navDrawer" class="panel-overlay" aria-label="بستن منو"></label>
 
         {{-- Main column --}}
         <div class="panel-main">

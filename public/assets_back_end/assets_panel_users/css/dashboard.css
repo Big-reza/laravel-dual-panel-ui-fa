@@ -15,8 +15,8 @@
     padding: 26px 28px;
     border-radius: var(--panel-radius);
     color: #ffffff;
-    background: linear-gradient(135deg, #0ea5e9 0%, #2563eb 100%);
-    box-shadow: 0 20px 40px -22px rgba(14, 165, 233, 0.75);
+    background: #406794;
+    box-shadow: 0 20px 40px -22px rgba(55, 94, 137, 0.75);
 }
 
 .welcome-card::before,
@@ -57,7 +57,7 @@
 
 .welcome-text p {
     font-size: 13px;
-    color: #e0f2fe;
+    color: #e8eff6;
 }
 
 .welcome-actions {
@@ -84,7 +84,7 @@
 }
 
 .welcome-actions .btn.btn-light:hover {
-    background: #f0f9ff;
+    background: #f4f7fb;
 }
 
 .dashboard-grid {
@@ -104,9 +104,9 @@
     gap: 10px;
     margin-top: 20px;
     padding: 14px 18px;
-    border: 1px dashed #bae6fd;
+    border: 1px dashed #cbdaec;
     border-radius: 14px;
-    background: #f0f9ff;
+    background: #f4f7fb;
     font-size: 12.5px;
     color: var(--panel-primary-dark);
 }
@@ -115,6 +115,61 @@
     width: 18px;
     height: 18px;
     flex-shrink: 0;
+}
+
+/* Pending invoice notice */
+
+.dash-banner {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-bottom: 22px;
+    padding: 16px 18px;
+    border: 1px solid #fde68a;
+    border-radius: var(--panel-radius);
+    background: #fff7ed;
+}
+
+.dash-banner-icon {
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: #fef3c7;
+    color: #b45309;
+    flex-shrink: 0;
+}
+
+.dash-banner-icon svg {
+    width: 22px;
+    height: 22px;
+}
+
+.dash-banner-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    flex: 1;
+    min-width: 200px;
+    line-height: 1.7;
+}
+
+.dash-banner-text strong {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #92400e;
+}
+
+.dash-banner-text span {
+    font-size: 12px;
+    color: #a16207;
+}
+
+.dash-banner .btn {
+    padding: 9px 16px;
+    font-size: 12.5px;
 }
 
 /* Quick links list */
@@ -134,16 +189,16 @@
     padding: 11px 12px;
     border: 1px solid var(--panel-border);
     border-radius: 12px;
-    background: #f8fafc;
+    background: #f8f8f7;
     font-size: 13px;
     font-weight: 500;
-    color: #334155;
+    color: #3d413f;
     transition: 0.2s ease;
 }
 
 .quick-links a:hover {
-    border-color: #bae6fd;
-    background: #f0f9ff;
+    border-color: #cbdaec;
+    background: #f4f7fb;
     color: var(--panel-primary-dark);
     transform: translateX(-3px);
 }
@@ -168,7 +223,7 @@
     margin-inline-start: auto;
     width: 16px;
     height: 16px;
-    color: #94a3b8;
+    color: #989d9a;
 }
 
 .orders-empty {

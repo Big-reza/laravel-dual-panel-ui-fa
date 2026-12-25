@@ -14,7 +14,13 @@
             <h1 class="page-title">سفارش‌ها</h1>
             <p class="page-subtitle">همه سفارش‌های ثبت‌شده در فروشگاه</p>
         </div>
-        <span class="badge badge-admin">۶ سفارش</span>
+        <div class="toolbar">
+            <span class="badge badge-admin">۶ سفارش</span>
+            <a href="{{ route('admin.orders.create') }}" class="btn btn-primary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+                ثبت سفارش / فاکتور
+            </a>
+        </div>
     </div>
 
     <section class="card">
@@ -56,7 +62,7 @@
                         <td><span class="badge badge-admin">جدید</span></td>
                         <td>
                             <div class="table-actions">
-                                <a href="#" class="table-link" data-toast="این بخش فقط ظاهر است">مشاهده</a>
+                                <a href="{{ route('admin.orders.show', ['id' => 1]) }}" class="table-link">مشاهده</a>
                             </div>
                         </td>
                     </tr>
@@ -68,7 +74,7 @@
                         <td><span class="badge badge-admin">جدید</span></td>
                         <td>
                             <div class="table-actions">
-                                <a href="#" class="table-link" data-toast="این بخش فقط ظاهر است">مشاهده</a>
+                                <a href="{{ route('admin.orders.show', ['id' => 1]) }}" class="table-link">مشاهده</a>
                             </div>
                         </td>
                     </tr>
@@ -80,7 +86,7 @@
                         <td><span class="badge badge-warning">در حال ارسال</span></td>
                         <td>
                             <div class="table-actions">
-                                <a href="#" class="table-link" data-toast="این بخش فقط ظاهر است">مشاهده</a>
+                                <a href="{{ route('admin.orders.show', ['id' => 1]) }}" class="table-link">مشاهده</a>
                             </div>
                         </td>
                     </tr>
@@ -92,7 +98,7 @@
                         <td><span class="badge badge-success">تحویل شده</span></td>
                         <td>
                             <div class="table-actions">
-                                <a href="#" class="table-link" data-toast="این بخش فقط ظاهر است">مشاهده</a>
+                                <a href="{{ route('admin.orders.show', ['id' => 1]) }}" class="table-link">مشاهده</a>
                             </div>
                         </td>
                     </tr>
@@ -104,7 +110,7 @@
                         <td><span class="badge badge-danger">لغو شده</span></td>
                         <td>
                             <div class="table-actions">
-                                <a href="#" class="table-link" data-toast="این بخش فقط ظاهر است">مشاهده</a>
+                                <a href="{{ route('admin.orders.show', ['id' => 1]) }}" class="table-link">مشاهده</a>
                             </div>
                         </td>
                     </tr>
@@ -116,7 +122,7 @@
                         <td><span class="badge badge-success">تحویل شده</span></td>
                         <td>
                             <div class="table-actions">
-                                <a href="#" class="table-link" data-toast="این بخش فقط ظاهر است">مشاهده</a>
+                                <a href="{{ route('admin.orders.show', ['id' => 1]) }}" class="table-link">مشاهده</a>
                             </div>
                         </td>
                     </tr>

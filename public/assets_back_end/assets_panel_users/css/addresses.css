@@ -1,0 +1,140 @@
+/* =========================================================
+   Users Panel - Addresses page
+   Address cards and add form
+   ========================================================= */
+
+.address-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.address-card {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 18px;
+}
+
+.address-card.is-default {
+    border-color: #6290c5;
+    box-shadow: 0 16px 34px -28px rgba(55, 94, 137, 0.9);
+}
+
+.address-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 2px;
+}
+
+.address-head strong {
+    font-size: 13.5px;
+    font-weight: 700;
+}
+
+.address-meta {
+    font-size: 11.5px;
+    color: var(--panel-muted);
+}
+
+.address-text {
+    margin: 4px 0;
+    font-size: 12.5px;
+    line-height: 1.9;
+    color: #525754;
+}
+
+.address-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 8px;
+    padding-top: 12px;
+    border-top: 1px dashed var(--panel-border);
+}
+
+.address-actions .btn {
+    padding: 7px 12px;
+    font-size: 11.5px;
+}
+
+.address-actions .btn.danger {
+    color: #942d24;
+}
+
+.address-actions .btn.danger:hover {
+    border-color: #efcac5;
+    background: #fbf0ee;
+    color: #942d24;
+}
+
+.address-actions .is-hidden {
+    display: none;
+}
+
+/* ---------------- Add form ---------------- */
+
+.address-form-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px 20px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.address-form-head::-webkit-details-marker {
+    display: none;
+}
+
+.address-form-head span:first-child {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.6;
+}
+
+.address-form-head strong {
+    font-size: 13.5px;
+    font-weight: 700;
+}
+
+.address-form-head small {
+    font-size: 11.5px;
+    color: var(--panel-muted);
+}
+
+.address-plus {
+    width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    background: var(--panel-primary-soft);
+    color: var(--panel-primary-dark);
+    flex-shrink: 0;
+    transition: transform 0.25s ease;
+}
+
+.address-plus svg {
+    width: 18px;
+    height: 18px;
+}
+
+.address-form[open] .address-form-head {
+    border-bottom: 1px solid var(--panel-border);
+}
+
+.address-form[open] .address-plus {
+    transform: rotate(45deg);
+}
+
+@media (max-width: 560px) {
+    .address-grid {
+        grid-template-columns: 1fr;
+    }
+}

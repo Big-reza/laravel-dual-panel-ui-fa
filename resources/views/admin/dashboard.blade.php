@@ -144,7 +144,7 @@
                         <strong>۷۲٪</strong>
                     </div>
                     <div class="progress">
-                        <div class="progress-bar" data-value="72" style="width: 72%"></div>
+                        <div class="progress-bar" style="width: 72%"></div>
                     </div>
                     <span class="status-value">۷۲٪ از هدف ماهانه محقق شده است</span>
                 </li>
@@ -154,7 +154,7 @@
                         <strong>۴۵٪</strong>
                     </div>
                     <div class="progress">
-                        <div class="progress-bar is-alt" data-value="45" style="width: 45%"></div>
+                        <div class="progress-bar is-alt" style="width: 45%"></div>
                     </div>
                     <span class="status-value">۴۵٪ از فضای انبار پر شده است</span>
                 </li>
@@ -164,7 +164,7 @@
                         <strong>۹۰٪</strong>
                     </div>
                     <div class="progress">
-                        <div class="progress-bar is-green" data-value="90" style="width: 90%"></div>
+                        <div class="progress-bar is-green" style="width: 90%"></div>
                     </div>
                     <span class="status-value">۹۰٪ از نظرسنجی‌ها مثبت بوده است</span>
                 </li>
@@ -180,7 +180,3 @@
         <span>این داشبورد فقط ظاهر است. بعداً می‌توانید داده‌های واقعی را از کنترلر به همین بخش‌ها وصل کنید.</span>
     </div>
 @endsection
-
-@push('scripts')
-    <script src="{{ asset('assets_back_end/assets_panel_admin/js/dashboard.js') }}" defer></script>
-@endpush

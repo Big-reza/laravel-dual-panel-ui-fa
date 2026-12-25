@@ -1,0 +1,129 @@
+/* =========================================================
+   Admin Panel - Create order / invoice page
+   Item rows editor and live totals bar
+   ========================================================= */
+
+.order-items-editor {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+}
+
+.order-item-row {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) 90px 150px 140px 38px;
+    gap: 10px;
+    align-items: center;
+}
+
+.order-item-row + .order-item-row {
+    padding-top: 10px;
+    border-top: 1px dashed var(--admin-border);
+}
+
+.order-item-row .form-input,
+.order-item-row .form-select {
+    width: 100%;
+    min-width: 0;
+}
+
+.row-total {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #3d413f;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.row-remove {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--admin-border);
+    border-radius: 6px;
+    color: #b3382d;
+    background: #ffffff;
+    transition: 0.2s ease;
+}
+
+.row-remove svg {
+    width: 16px;
+    height: 16px;
+}
+
+.row-remove:hover {
+    border-color: #efcac5;
+    background: #fbf0ee;
+}
+
+/* ---------------- Totals bar ---------------- */
+
+.order-summary-bar {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin: 0 20px 4px;
+    padding: 14px 16px;
+    border: 1px solid var(--admin-border);
+    border-radius: var(--admin-radius);
+    background: #f8f8f7;
+}
+
+.order-summary-bar > div {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    line-height: 1.6;
+    min-width: 0;
+}
+
+.order-summary-bar span {
+    font-size: 11.5px;
+    color: var(--admin-muted);
+}
+
+.order-summary-bar b {
+    font-size: 13px;
+    font-weight: 700;
+    color: #3d413f;
+    white-space: nowrap;
+}
+
+.order-summary-bar .is-total b {
+    font-size: 15px;
+    color: var(--admin-primary-dark);
+}
+
+@media (max-width: 860px) {
+    .order-item-row {
+        grid-template-columns: minmax(0, 1fr) 80px 120px 38px;
+    }
+
+    .order-item-row .row-total {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        text-align: start;
+    }
+
+    .order-item-row .row-remove {
+        grid-row: 1;
+        grid-column: 4;
+    }
+
+    .order-summary-bar {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 560px) {
+    .order-items-editor {
+        padding: 14px;
+    }
+
+    .order-summary-bar {
+        margin: 0 14px 4px;
+        grid-template-columns: 1fr;
+    }
+}
