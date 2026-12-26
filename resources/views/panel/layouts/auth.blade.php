@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="{{ asset('assets_front_end/fonts/fonts.css') }}">
 
     <!-- Shared users auth styles -->
-    <link rel="stylesheet" href="{{ asset('assets_back_end/assets_panel_users/css/auth.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets_back_end/assets_panel_users/css/user_auth.css') }}">
 
     <!-- Page specific styles -->
     @stack('styles')

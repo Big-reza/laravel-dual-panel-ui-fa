@@ -171,6 +171,47 @@
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
                     <span class="nav-text">روش‌های ارسال</span>
                 </a>
+        <span class="nav-label">امکانات</span>
+        <a href="{{ route('admin.payment-methods') }}" class="nav-link {{ request()->routeIs('admin.payment-methods') ? 'is-active' : '' }}" title="روش‌های پرداخت">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 5h18v14H3zM3 10h18M7 15h4"/></svg>
+            <span class="nav-text">روش‌های پرداخت</span>
+        </a>
+        <a href="{{ route('admin.suppliers') }}" class="nav-link {{ request()->routeIs('admin.suppliers') ? 'is-active' : '' }}" title="تأمین‌کنندگان">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 6h12v11H2zM14 10h4l3 3v4h-7M6 17a2 2 0 1 0 .01 0M17 17a2 2 0 1 0 .01 0"/></svg>
+            <span class="nav-text">تأمین‌کنندگان</span>
+        </a>
+        <a href="{{ route('admin.notifications') }}" class="nav-link {{ request()->routeIs('admin.notifications') ? 'is-active' : '' }}" title="ارسال اعلان">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11v3l12 5V6zM15 9a4 4 0 0 1 0 7M6 15v5h4v-3"/></svg>
+            <span class="nav-text">ارسال اعلان</span>
+        </a>
+        <a href="{{ route('admin.returns') }}" class="nav-link {{ request()->routeIs('admin.returns') ? 'is-active' : '' }}" title="مدیریت مرجوعی‌ها">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 7L4 12l5 5M4 12h11a5 5 0 0 0 0-10h-2"/></svg>
+            <span class="nav-text">مدیریت مرجوعی‌ها</span>
+        </a>
+        <a href="{{ route('admin.invoices') }}" class="nav-link {{ request()->routeIs('admin.invoices') ? 'is-active' : '' }}" title="فاکتورها">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></svg>
+            <span class="nav-text">فاکتورها</span>
+        </a>
+        <a href="{{ route('admin.inventory') }}" class="nav-link {{ request()->routeIs('admin.inventory') ? 'is-active' : '' }}" title="موجودی انبار">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16v5H4zM6 9v11h12V9M10 13h4"/></svg>
+            <span class="nav-text">موجودی انبار</span>
+        </a>
+        <a href="{{ route('admin.warranty.index') }}" class="nav-link {{ request()->routeIs('admin.warranty.*') ? 'is-active' : '' }}" title="درخواست‌های گارانتی">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4"/></svg>
+            <span class="nav-text">درخواست‌های گارانتی</span>
+        </a>
+        <a href="{{ route('admin.stock-alerts.index') }}" class="nav-link {{ request()->routeIs('admin.stock-alerts.*') ? 'is-active' : '' }}" title="لیست انتظار موجودی">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 9a6 6 0 0 1 12 0c0 6 2 7 2 8H4c0-1 2-2 2-8M10 21h4"/></svg>
+            <span class="nav-text">لیست انتظار موجودی</span>
+        </a>
+        <a href="{{ route('admin.rewards.index') }}" class="nav-link {{ request()->routeIs('admin.rewards.*') ? 'is-active' : '' }}" title="باشگاه مشتریان">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z"/></svg>
+            <span class="nav-text">باشگاه مشتریان</span>
+        </a>
+        <a href="{{ route('admin.faq.index') }}" class="nav-link {{ request()->routeIs('admin.faq.*') ? 'is-active' : '' }}" title="مدیریت سوالات متداول">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 9a3 3 0 1 1 4 3c-1 .5-1 1-1 2M12 18h.01M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20"/></svg>
+            <span class="nav-text">مدیریت سوالات متداول</span>
+        </a>
     </nav>
 
     {{-- Bottom block: general links and signed-in admin --}}

@@ -1,0 +1,28 @@
+/* Module pages */
+.m-title { margin: 0 0 16px; font-size: 22px; }
+.m-card { background: #fff; color: #1f2937; border: 1px solid #e5e7eb; border-radius: 14px; padding: 16px; margin-block: 16px; }
+.m-scroll { overflow-x: auto; }
+.m-table { width: 100%; border-collapse: collapse; white-space: nowrap; }
+.m-table th, .m-table td { padding: 12px; text-align: start; border-bottom: 1px solid #eef0f3; }
+.m-actions { display: flex; gap: 6px; align-items: flex-start; }
+.m-confirm summary { list-style: none; }
+.m-confirm summary::-webkit-details-marker { display: none; }
+.m-confirm button { margin-top: 6px; }
+.m-form { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; }
+.m-form label { display: grid; gap: 6px; flex: 1 1 200px; font-size: 13px; }
+.m-form input { font: inherit; padding: 9px 12px; border: 1px solid #d1d5db; border-radius: 8px; }
+.m-btn { display: inline-block; font: inherit; padding: 9px 24px; border: 0; border-radius: 8px; background: #1d4ed8; color: #fff; text-decoration: none; cursor: pointer; }
+
+/* Inline delete confirm: [confirm] [cancel] */
+.m-actions { align-items: center; }
+.m-confirm { display: inline-flex; flex-direction: row-reverse; gap: 6px; align-items: center; }
+.m-confirm button { margin: 0; }
+.m-confirm[open] summary { font-size: 0; color: #374151; background: #eef0f3; }
+.m-confirm[open] summary::after { content: "انصراف"; font-size: 13px; }
+.m-form input, .m-form .m-btn, .m-form .table-link { box-sizing: border-box; height: 44px; }
+.m-form .m-btn, .m-form .table-link { min-width: 150px; justify-content: center; margin: 0; }
+.m-form select, .m-form textarea { box-sizing: border-box; font: inherit; padding: 9px 12px; border: 1px solid #d1d5db; border-radius: 8px; }
+.m-form select { height: 44px; }
+.m-form .m-wide { flex-basis: 100%; }
+.m-form .m-check { display: flex; align-items: center; gap: 8px; }
+.m-form .m-check input { width: 18px; height: 18px; }

@@ -1,0 +1,26 @@
+.co-steps { display: flex; gap: 8px; list-style: none; padding: 0; margin: 0 0 16px; }
+.co-steps li { flex: 1; text-align: center; padding: 8px; font-size: 13px; color: #64748b; border-bottom: 3px solid #e2e8f0; }
+.co-steps .is-done { border-color: #93b4f5; }
+.co-steps .is-active { color: #1d4ed8; font-weight: 700; border-color: #1d4ed8; }
+.co { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+.co-main { display: grid; gap: 16px; }
+.co-box { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 20px; box-shadow: 0 8px 24px -20px rgba(15, 23, 42, .35); }
+.co-box h2 { display: flex; align-items: center; gap: 10px; font-size: 16px; margin: 0 0 16px; }
+.co-num { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: #e8f0fe; color: #1d4ed8; font-size: 13px; }
+.co-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.co-fields label, label.co-wide { display: grid; gap: 6px; font-size: 13px; }
+.co-fields .co-wide { grid-column: 1 / -1; }
+.co input:not([type="radio"]), .co textarea { box-sizing: border-box; width: 100%; font: inherit; font-size: 16px; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 10px; background: #f8fafc; }
+.co input:focus, .co textarea:focus { outline: 2px solid #1d4ed8; background: #fff; }
+.co textarea { resize: vertical; }
+.co-option { display: flex; align-items: center; gap: 12px; padding: 14px; margin-bottom: 8px; border: 1px solid #e2e8f0; border-radius: 12px; cursor: pointer; }
+.co-option:has(input:checked) { border-color: #1d4ed8; background: #f3f7ff; }
+.co-option span { display: grid; flex: 1; }
+.co-option small { color: #64748b; }
+.co-option em { font-style: normal; font-size: 13px; }
+.co-summary { position: sticky; top: 16px; }
+.co-row { display: flex; justify-content: space-between; gap: 8px; }
+.co-total { font-weight: 700; border-top: 1px dashed #cbd5e1; padding-top: 12px; }
+.co-pay { width: 100%; font: inherit; padding: 13px; border: 0; border-radius: 12px; background: #1d4ed8; color: #fff; cursor: pointer; }
+.co-back { display: block; text-align: center; margin-top: 12px; font-size: 13px; color: #64748b; }
+@media (max-width: 800px) { .co, .co-fields { grid-template-columns: minmax(0, 1fr); } .co-summary { position: static; } }

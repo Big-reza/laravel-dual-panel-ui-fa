@@ -104,7 +104,7 @@
                     <span class="nav-text">کدهای تخفیف من</span>
                 </a>
                 <a href="{{ route('panel.returns') }}" class="nav-link {{ request()->routeIs('panel.returns') ? 'is-active' : '' }}" title="مرجوعی و گارانتی">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 5 5v6"/></svg>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7L4 12l5 5M4 12h11a5 5 0 0 0 0-10h-2"/></svg>
                     <span class="nav-text">مرجوعی و گارانتی</span>
                 </a>
                 <a href="{{ route('panel.reviews') }}" class="nav-link {{ request()->routeIs('panel.reviews') ? 'is-active' : '' }}" title="نظرات من">
@@ -112,9 +112,50 @@
                     <span class="nav-text">نظرات من</span>
                 </a>
                 <a href="{{ route('panel.notifications') }}" class="nav-link {{ request()->routeIs('panel.notifications') ? 'is-active' : '' }}" title="اعلان‌ها">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M10 21h4"/></svg>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v3l12 5V6zM15 9a4 4 0 0 1 0 7M6 15v5h4v-3"/></svg>
                     <span class="nav-text">اعلان‌ها</span>
                 </a>
+        <span class="nav-label">امکانات</span>
+        <a href="{{ route('panel.preferences') }}" class="nav-link {{ request()->routeIs('panel.preferences') ? 'is-active' : '' }}" title="تنظیمات اعلان‌ها">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h10M18 7h2M4 17h2M10 17h10M16 4v6M8 14v6"/></svg>
+            <span class="nav-text">تنظیمات اعلان‌ها</span>
+        </a>
+        <a href="{{ route('panel.questions') }}" class="nav-link {{ request()->routeIs('panel.questions') ? 'is-active' : '' }}" title="پرسش‌های من">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16v12H9l-5 4zM9 10h.01M12 10h.01M15 10h.01"/></svg>
+            <span class="nav-text">پرسش‌های من</span>
+        </a>
+        <a href="{{ route('panel.gift-cards') }}" class="nav-link {{ request()->routeIs('panel.gift-cards') ? 'is-active' : '' }}" title="کارت هدیه">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 10h18v11H3zM3 7h18v3H3zM12 7v14M12 7C8 7 6 3 9 3s3 4 3 4 0-4 3-4 1 4-3 4"/></svg>
+            <span class="nav-text">کارت هدیه</span>
+        </a>
+        <a href="{{ route('panel.transactions') }}" class="nav-link {{ request()->routeIs('panel.transactions') ? 'is-active' : '' }}" title="تراکنش‌های من">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 8h15l-4-4M20 16H5l4 4"/></svg>
+            <span class="nav-text">تراکنش‌های من</span>
+        </a>
+        <a href="{{ route('panel.invoices') }}" class="nav-link {{ request()->routeIs('panel.invoices') ? 'is-active' : '' }}" title="فاکتورها">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></svg>
+            <span class="nav-text">فاکتورها</span>
+        </a>
+        <a href="{{ route('panel.tracking') }}" class="nav-link {{ request()->routeIs('panel.tracking') ? 'is-active' : '' }}" title="پیگیری مرسوله">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11zM12 8a2 2 0 1 0 0 4 2 2 0 0 0 0-4"/></svg>
+            <span class="nav-text">پیگیری مرسوله</span>
+        </a>
+        <a href="{{ route('panel.warranty.index') }}" class="nav-link {{ request()->routeIs('panel.warranty.*') ? 'is-active' : '' }}" title="گارانتی من">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4"/></svg>
+            <span class="nav-text">گارانتی من</span>
+        </a>
+        <a href="{{ route('panel.stock-alerts.index') }}" class="nav-link {{ request()->routeIs('panel.stock-alerts.*') ? 'is-active' : '' }}" title="خبرم کن">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 9a6 6 0 0 1 12 0c0 6 2 7 2 8H4c0-1 2-2 2-8M10 21h4"/></svg>
+            <span class="nav-text">خبرم کن</span>
+        </a>
+        <a href="{{ route('panel.rewards.index') }}" class="nav-link {{ request()->routeIs('panel.rewards.*') ? 'is-active' : '' }}" title="امتیازهای من">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z"/></svg>
+            <span class="nav-text">امتیازهای من</span>
+        </a>
+        <a href="{{ route('panel.faq.index') }}" class="nav-link {{ request()->routeIs('panel.faq.*') ? 'is-active' : '' }}" title="سوالات متداول">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 9a3 3 0 1 1 4 3c-1 .5-1 1-1 2M12 18h.01M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20"/></svg>
+            <span class="nav-text">سوالات متداول</span>
+        </a>
     </nav>
 
     {{-- Bottom block: general links and signed-in user --}}
